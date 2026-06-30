@@ -1,0 +1,58 @@
+
+
+/* Card Design */
+.custom-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Feature Boxes */
+.feature-box {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px 0;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.feature-box:hover {
+  background: #0d6efd;
+  color: white;
+}
+
+/* Section spacing */
+h2, h3 {
+  font-weight: bold;
+}
+
+
+
+.gallery-img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery-img:hover {
+  transform: scale(1.1);
+}
+
+
+.image-wrapper {
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  width: 100%;
+  text-align: center;
+}

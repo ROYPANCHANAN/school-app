@@ -1,0 +1,26 @@
+
+.card {
+  border-radius: 15px;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa;
+  cursor: pointer;
+}
+
+.blog-card {
+  transition: transform 0.3s;
+  background: #fdf6ff;
+}
+
+.blog-card:hover {
+  transform: scale(1.05);
+}
+
+h2 {
+  font-family: 'Comic Sans MS', cursive;
+}
+
+button {
+  border-radius: 20px;
+}
